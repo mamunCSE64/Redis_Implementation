@@ -10,7 +10,7 @@ using Project2.Context;
 
 namespace Project2.Migrations
 {
-    [DbContext(typeof(ApplicationDbContext))]
+    [DbContext(typeof(BaseAppDbContext))]
     [Migration("20250709103220_initial")]
     partial class initial
     {

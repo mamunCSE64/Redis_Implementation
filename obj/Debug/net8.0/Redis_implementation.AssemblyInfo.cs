@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Redis_implementation")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+86d0694ae9faa19d88775bd35f88e55b9733c325")]
 [assembly: System.Reflection.AssemblyProductAttribute("Redis_implementation")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Redis_implementation")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

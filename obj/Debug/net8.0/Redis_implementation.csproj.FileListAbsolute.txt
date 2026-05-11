@@ -139,3 +139,4 @@ C:\Users\TechnoNext\OneDrive\Desktop\DotNet\Project2\Project2\obj\Debug\net8.0\r
 C:\Users\TechnoNext\OneDrive\Desktop\DotNet\Project2\Project2\obj\Debug\net8.0\Redis_implementation.pdb
 C:\Users\TechnoNext\OneDrive\Desktop\DotNet\Project2\Project2\obj\Debug\net8.0\Redis_implementation.genruntimeconfig.cache
 C:\Users\TechnoNext\OneDrive\Desktop\DotNet\Project2\Project2\obj\Debug\net8.0\ref\Redis_implementation.dll
+C:\Users\TechnoNext\OneDrive\Desktop\DotNet\Project2\Project2\obj\Debug\net8.0\Redis_implementation.sourcelink.json

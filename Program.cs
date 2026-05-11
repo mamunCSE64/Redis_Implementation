@@ -10,10 +10,14 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 // DB
-builder.Services.AddDbContext<ApplicationDbContext>(options =>
-    options.UseNpgsql(builder.Configuration.GetConnectionString("connectionString"))
-);
-
+//Write
+builder.Services.AddDbContext<ApplicationWriteDbContext>(options =>
+    options.UseNpgsql(
+        builder.Configuration.GetConnectionString("WriteDb")));
+//Read
+builder.Services.AddDbContext<ApplicationReadDbContext>(options =>
+    options.UseNpgsql(
+        builder.Configuration.GetConnectionString("ReadDb")));
 // Redis
 builder.Services.AddSingleton<IConnectionMultiplexer>(sp =>
     ConnectionMultiplexer.Connect(
